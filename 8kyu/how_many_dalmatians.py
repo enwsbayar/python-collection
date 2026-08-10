@@ -14,7 +14,6 @@ def how_many_dalmatians(n):
 return respond
 
 #answer
-
 def how_many_dalmatians(n):
     dogs = [
         "Hardly any",
