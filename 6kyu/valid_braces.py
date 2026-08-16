@@ -16,7 +16,6 @@
 
 def valid_braces(string):
     stack = []
-
     for char in string:
         if char in "([{":
             stack.append(char)
